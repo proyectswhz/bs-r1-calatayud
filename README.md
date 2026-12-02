@@ -23,7 +23,7 @@ El código se organiza de forma modular dividiendo la interfaz en componentes y 
 ## Instalación y ejecución
 
 1. Clonar el repositorio:
-   git clone [<URL-del-repositorio>](https://github.com/proyectswhz/bs-r1-calatayud.git)
+   git clone [https://github.com/proyectswhz/bs-r1-calatayud.git]
 
 2. Entrar en la carpeta del proyecto:
    cd bs-r1-calatayud
